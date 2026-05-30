@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Rushan Inu Clicker</title>
+    <style>
+        body { background-color: #0b0c1e; color: white; text-align: center; font-family: sans-serif; }
+        #logo { width: 300px; margin-top: 50px; cursor: pointer; }
+        #balance { font-size: 2.5rem; margin: 20px; color: #ffcc00; }
+    </style>
+</head>
+<body>
+    <h1>Rushan Inu</h1>
+    <div id="balance">0 RINU</div>
+    <img src="https://i.postimg.cc/1LSBzLML/Chat-GPT-Image-10-maa-2026-g-09-18-10.png" id="logo" onclick="clickRinu()">
+    
+    <script>
+        let balance = 0;
+        function clickRinu() {
+            balance += 1;
+            document.getElementById('balance').innerText = balance + " RINU";
+        }
+    </script>
+</body>
+</html>
